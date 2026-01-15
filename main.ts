@@ -1,0 +1,10 @@
+input.onGesture(Gesture.Shake, function () {
+    CutebotPro.angleRunning(CutebotProWheel.LeftWheel, 90, CutebotProAngleUnits.Angle)
+    CutebotPro.distanceRunning(CutebotProOrientation.Advance, 50, CutebotProDistanceUnits.Cm)
+    CutebotPro.angleRunning(CutebotProWheel.LeftWheel, 90, CutebotProAngleUnits.Angle)
+    CutebotPro.distanceRunning(CutebotProOrientation.Advance, 50, CutebotProDistanceUnits.Cm)
+    CutebotPro.angleRunning(CutebotProWheel.LeftWheel, 90, CutebotProAngleUnits.Angle)
+    CutebotPro.distanceRunning(CutebotProOrientation.Advance, 50, CutebotProDistanceUnits.Cm)
+    CutebotPro.angleRunning(CutebotProWheel.LeftWheel, 90, CutebotProAngleUnits.Angle)
+    CutebotPro.distanceRunning(CutebotProOrientation.Advance, 50, CutebotProDistanceUnits.Cm)
+})
